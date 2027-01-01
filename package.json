@@ -8,16 +8,16 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@astrojs/markdown-remark": "^7.3.10",
-    "@astrojs/sitemap": "^3.7.6",
+    "@astrojs/markdown-remark": "^7.4.0",
+    "@astrojs/sitemap": "^3.7.8",
     "@tailwindcss/vite": "^4.3.5",
-    "astro": "^7.4.13",
+    "astro": "^7.5.4",
     "tailwindcss": "^4.3.5"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
-    "playwright": "^1.65.1",
-    "sharp": "^0.35.5",
+    "playwright": "^1.66.1",
+    "sharp": "^0.35.6",
     "typescript": "6"
   },
   "packageManager": "bun@1.4.2"
